@@ -188,10 +188,9 @@ sequenceDiagram
 
     GH->>AP: workflow_run completed
     activate AP
-    AP->>GH: Apply pr-pull label
+    AP->>PB: workflow_dispatch (PR number, head SHA)
     deactivate AP
 
-    GH->>PB: pull_request_target labeled
     activate PB
     PB->>PB: brew pr-pull (embed bottles)
     PB->>GH: Push to master & delete branch

@@ -118,3 +118,18 @@ SHA512: 2d72a2b767e8ace903bae0ac31ffcf2e17adcd4ea94197a2ef4da4ed4be7ff4645c58923
 Description: Interactive command-line JMX client
 Distribution: development
 
+Package: jmxsh
+Architecture: all
+Version: 1.5.3
+Priority: optional
+Section: misc
+Maintainer: nyg
+Filename: pool/main/jmxsh-1.5.3.deb
+Size: 5772030
+MD5sum: 789f3d3873cd34ec761e669b2f2dc4e4
+SHA1: f7e023f99da615b6293c8046b21177c767428bd3
+SHA256: 637c9b5ed964e4b119feef6a101b3589afcb1e88daf9b8ffb0c7def8310e4065
+SHA512: 361ad12249e977109d422670c2f57f45cd9b43d50cb264e8273aa5075c0fecfa08263a67c420378d01c722b7eb291bf32f3d80c73773d07c953efb13428253a5
+Description: Interactive command-line JMX client
+Distribution: development
+

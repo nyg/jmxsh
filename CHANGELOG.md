@@ -1,6 +1,38 @@
 # Changelog
 
 
+## [1.5.3](https://github.com/nyg/jmxsh/compare/v1.5.2..v1.5.3) - 2026-12-06
+
+### ⛰️  Features
+
+- [`e479142`](https://github.com/nyg/jmxsh/commit/e479142f37f8e4b6078f52de2d42143d0107c18a) *(docs)* Count page views of jmx.sh ([#105](https://github.com/nyg/jmxsh/issues/105))
+- [`0283020`](https://github.com/nyg/jmxsh/commit/0283020df73c8d4a8915c3104b0f8437b9f29e3a) *(cmd)* Accept JSON parameters and parse rich types ([#96](https://github.com/nyg/jmxsh/issues/96))
+
+### 🐛 Bug Fixes
+
+- [`e83fa15`](https://github.com/nyg/jmxsh/commit/e83fa1532cd1d3bbb0b467ac5d27a3fe2bdd6166) *(deps)* Update all stable non-major dependencies ([#106](https://github.com/nyg/jmxsh/issues/106))
+- [`99c2981`](https://github.com/nyg/jmxsh/commit/99c2981667d8b130c2cf299288abf51aa9ba5d9c) *(deps)* Update all stable non-major dependencies ([#103](https://github.com/nyg/jmxsh/issues/103))
+- [`53482d3`](https://github.com/nyg/jmxsh/commit/53482d30c64edcab6577a7661b6a566520c7b27e) *(deps)* Update all stable non-major dependencies ([#101](https://github.com/nyg/jmxsh/issues/101))
+- [`79d9f1c`](https://github.com/nyg/jmxsh/commit/79d9f1cda4388f206e485b5327d6b35c1cf35fa6) *(cmd)* Scope bean completion to selected domain ([#97](https://github.com/nyg/jmxsh/issues/97))
+- [`7c267a2`](https://github.com/nyg/jmxsh/commit/7c267a2b4f2e59fc5a86153f76577fa5bb053056) *(deps)* Update all stable non-major dependencies ([#95](https://github.com/nyg/jmxsh/issues/95))
+
+### 📚 Documentation
+
+- [`b6158a9`](https://github.com/nyg/jmxsh/commit/b6158a9223307e1a003fdfda70e1afbf8931211a) Show homebrew-tap publish as workflow_dispatch ([#111](https://github.com/nyg/jmxsh/issues/111))
+- [`fcc9e2e`](https://github.com/nyg/jmxsh/commit/fcc9e2ef9d8bc5adafdbc5b4da79bdbc95c8ed2c) Move Copilot instructions to AGENTS.md ([#104](https://github.com/nyg/jmxsh/issues/104))
+- [`ebbcc5e`](https://github.com/nyg/jmxsh/commit/ebbcc5e011578fa03a62fe9a49a8f24c89858063) Remove TODO.md ([#99](https://github.com/nyg/jmxsh/issues/99))
+
+### ⚙️ Miscellaneous
+
+- [`a44906e`](https://github.com/nyg/jmxsh/commit/a44906ed91ba95efec0eb05d01b12a171f10771c) Call the shared Maven CI workflow ([#112](https://github.com/nyg/jmxsh/issues/112))
+- [`5071267`](https://github.com/nyg/jmxsh/commit/5071267b896609ff66a42b3e1983b032d7926cfc) Update the GoatCounter script to count.v5.js ([#110](https://github.com/nyg/jmxsh/issues/110))
+- [`5dafe1e`](https://github.com/nyg/jmxsh/commit/5dafe1efcdc47ddc6a66c6f35461a825ebe5e580) *(deps)* Lock file maintenance ([#107](https://github.com/nyg/jmxsh/issues/107))
+- [`cb37068`](https://github.com/nyg/jmxsh/commit/cb370685e105061dd2ab79bc051253164b0f154d) Remove the PR title check ([#109](https://github.com/nyg/jmxsh/issues/109))
+- [`396c393`](https://github.com/nyg/jmxsh/commit/396c39393d4cae57e57919854f1110a43eeeecd2) Update the GoatCounter script every month ([#108](https://github.com/nyg/jmxsh/issues/108))
+- [`4a30b84`](https://github.com/nyg/jmxsh/commit/4a30b84b0858fa7d0417c18f88c74f6104a1df1c) *(deps)* Pin dependency java-jdk to 25.0.4+7.0.lts ([#102](https://github.com/nyg/jmxsh/issues/102))
+- [`0ed0dfc`](https://github.com/nyg/jmxsh/commit/0ed0dfcaf1ff30e0e60c1fce0184a0e03dc6a5f1) Update Sonar scanner and skip analysis without token ([#100](https://github.com/nyg/jmxsh/issues/100))
+- [`1a99d02`](https://github.com/nyg/jmxsh/commit/1a99d02976b2f8b5a01a897611dc6ae13e6d472f) *(deps)* Update actions/setup-java action to v6 ([#94](https://github.com/nyg/jmxsh/issues/94))
+
 ## [1.5.2](https://github.com/nyg/jmxsh/compare/v1.5.1..v1.5.2) - 2026-08-16
 
 ### 🐛 Bug Fixes
